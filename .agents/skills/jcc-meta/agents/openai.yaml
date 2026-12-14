@@ -1,0 +1,4 @@
+interface:
+  display_name: "金铲铲国服阵容研究"
+  short_description: "核对国服补丁，按每日样本筛选上分阵容，分析装备与海克斯"
+  default_prompt: "用 $jcc-meta 找出国服当前补丁后前四率最高的四套非专属阵容，并给出样本量和来源。"
